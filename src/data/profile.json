@@ -1,95 +1,95 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Max (Huizhen) Kang - Software Engineer | Full-Stack Developer",
+    "description": "Software engineer with 10+ years of experience building and maintaining web and business applications. Experienced in JavaScript, TypeScript, C#, .NET Core, Vue.js, React, Next.js, REST APIs, databases, and third-party integrations.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
       "frameworkName": "React",
       "frameworkUrl": "https://react.dev/",
-      "author": "AI under the guidance of DanG-IT Professional"
+      "author": "Max (Huizhen) Kang"
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Max (Huizhen) Kang",
+    "jobTitle": "Software Engineer | Full-Stack Developer",
+    "worksFor": "Not specified",
+    "location": "Edmonton, Alberta",
+    "countryCode": "CA",
+    "nationality": "Not specified",
+    "publisherName": "Max (Huizhen) Kang",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://max-kang.com",
+      "https://github.com/kanghuizhen"
     ]
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Max (Huizhen) Kang",
+    "summary": "a software engineer and full-stack developer with 10+ years of experience building web applications, backend systems, REST APIs, databases, and business solutions",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/kanghuizhen"
       },
       {
         "ariaLabel": "linkedin profile",
-        "screenReaderLabel": "Linkedin Profile",
+        "screenReaderLabel": "LinkedIn Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "#"
       },
       {
         "ariaLabel": "dribble profile",
         "screenReaderLabel": "Dribble Profile",
         "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "#"
       }
     ],
     "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
+      "url": "#",
       "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
+      "imageAlt": "Support link"
     },
     "image": {
       "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "alt": "Portrait of Max (Huizhen) Kang"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "intro": "Hi, I'm Max Kang, a software engineer based in Edmonton, with 10+ years of experience in full-stack and backend development.",
+    "toolsIntro": "My technical skills include:",
     "tools": [
-      "JavaScript",
-      "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "JavaScript, TypeScript, PHP",
+      "C#, .NET Core, ASP.NET",
+      "Vue.js, React, Next.js",
+      "REST APIs & Integrations",
+      "MSSQL, MySQL, MongoDB, Redis",
+      "AWS, Tailwind CSS"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "I enjoy building business applications and solving complex technical challenges. I led the OMS project and integrated Amazon, Shopify, eBay, and third-party platforms.",
+    "approach": "I focus on practical, maintainable solutions, clear business requirements, code quality, and team collaboration. I also enjoy mentoring developers and sharing technical knowledge."
   },
   "contacts": {
-    "title": "Let's start working together!",
+    "title": "Let's connect",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "kanghuizhen@gmail.com",
+    "location": "Edmonton, Alberta, Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
-        "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "label": "LinkedIn",
+        "url": "#"
       },
       {
-        "label": "Github",
-        "url": "https://github.com/Ladvace"
+        "label": "GitHub",
+        "url": "https://github.com/kanghuizhen"
       },
       {
         "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "url": "#"
       }
     ]
   },
@@ -101,14 +101,14 @@
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Currently studying Web Design and Development at NAIT, with expected graduation in 2026."
   },
   "sections": {
     "schoolAssignment": {
-      "title": "DMIT-2008 Theory 2",
+      "title": "NAIT - Web Design and Development",
       "href": "https://www.nait.ca/nait/marketing/new-media-and-it-programs",
       "target": "_blank",
-      "placeholder": "Final Graduating Class"
+      "placeholder": "Expected Graduation: 2026"
     },
     "comingSoon": {
       "title": "Coming Soon",
