@@ -1,6 +1,8 @@
 # Theory 2
 
-> Student Name: **YOUR_NAME**
+> Student Name: **Huizhen Kang**
+
+> GitHub Username: **kanghuizhen**
 
 ![Website Screenshot](./docs/images/screenshot.png)
 
